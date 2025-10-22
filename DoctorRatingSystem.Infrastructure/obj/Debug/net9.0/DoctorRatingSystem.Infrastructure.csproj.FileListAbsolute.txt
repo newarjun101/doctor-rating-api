@@ -1,0 +1,17 @@
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.csproj.AssemblyReference.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.AssemblyInfoInputs.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.AssemblyInfo.cs
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Infrastructure.deps.json
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Infrastructure.runtimeconfig.json
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Infrastructure.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Infrastructure.pdb
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Core.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/bin/Debug/net9.0/DoctorRatingSystem.Core.pdb
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRa.23C1BCE3.Up2Date
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/refint/DoctorRatingSystem.Infrastructure.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.pdb
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/DoctorRatingSystem.Infrastructure.genruntimeconfig.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Infrastructure/obj/Debug/net9.0/ref/DoctorRatingSystem.Infrastructure.dll

@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorRatingSystem.Tests", "DoctorRatingSystem.Tests\DoctorRatingSystem.Tests.csproj", "{47523536-9993-B89A-EFE2-A1D2A816CD3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoctorRatingSystem.API", "DoctorRatingSystem.API\DoctorRatingSystem.API.csproj", "{B9FAF7E9-7C0D-3CDE-4802-B247A5781D5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47523536-9993-B89A-EFE2-A1D2A816CD3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47523536-9993-B89A-EFE2-A1D2A816CD3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47523536-9993-B89A-EFE2-A1D2A816CD3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47523536-9993-B89A-EFE2-A1D2A816CD3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9FAF7E9-7C0D-3CDE-4802-B247A5781D5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9FAF7E9-7C0D-3CDE-4802-B247A5781D5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9FAF7E9-7C0D-3CDE-4802-B247A5781D5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9FAF7E9-7C0D-3CDE-4802-B247A5781D5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D40C6082-1408-4112-9259-416636D0E7F0}
+	EndGlobalSection
+EndGlobal

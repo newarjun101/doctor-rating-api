@@ -1,0 +1,11 @@
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/bin/Debug/net9.0/DoctorRatingSystem.Core.deps.json
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/bin/Debug/net9.0/DoctorRatingSystem.Core.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/bin/Debug/net9.0/DoctorRatingSystem.Core.pdb
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.AssemblyInfoInputs.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.AssemblyInfo.cs
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.csproj.CoreCompileInputs.cache
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/refint/DoctorRatingSystem.Core.dll
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/DoctorRatingSystem.Core.pdb
+/Users/monkey.d.luffy/Documents/TUTORIAL/c#/backend/DoctorRatingSystem/DoctorRatingSystem.Core/obj/Debug/net9.0/ref/DoctorRatingSystem.Core.dll
